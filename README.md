@@ -1,19 +1,20 @@
-Hi, I'm Nicole! 👋
+# Hi, I’m Nicole!
 
-I'm a first-year Computer Science student at UCLA, originally from New York City. I enjoy building software that solves everyday problems and learning how technology can make a difference in people's lives.
+I’m a first-year computer science student at UCLA, originally from New York City. I like working on backend systems and computer vision. Lately, I’ve been curious about how robots decide what to do when their surroundings change.
 
-🌱 What I'm learning
-I'm currently learning C++ and strengthening my skills in data structures, algorithms, and backend development.
+## Projects
 
-🎾 My interests
-I'm interested in software engineering, robotics, and sports analytics. Outside of coding, I enjoy playing tennis, playing electric guitar, watching K-dramas, and finding new bakeries!
+| Project | What I worked on |
+| --- | --- |
+| [Centimeter](https://github.com/NicoleSoltsov/Centimeter) | I worked on the Django backend for a classroom polling app, using WebSockets to deliver live updates. Our team piloted it with about 40 students in two classrooms. |
+| [BinBuddy](https://www.youtube.com/watch?v=eU3UG-_2RNc) | I programmed a Raspberry Pi robot to recognize green waste-bin markers with OpenCV and use an ultrasonic sensor to avoid obstacles. |
+| [Tinder for Food](https://github.com/notnavv/Tinder-for-Food) | I built a parser for UCLA dining menus and combined TF-IDF with dietary and allergen tags to help students find dishes similar to ones they liked. |
+| [DramaLog](https://github.com/NicoleSoltsov/DramaLog) | I built a K-drama tracker with Django and Vue so I could log episodes, write reviews, and find each show's soundtrack on Spotify. |
 
-💻 Featured project: Classroom Polling Platform
-I built a classroom polling platform using Django REST Framework, Django Channels, and Vue.js to give teachers an affordable way to collect student responses and display live results.
-- Teachers can create polls, and students can join and answer from their devices.
-- Results update in real time.
-- The backend prevents duplicate submissions and stops accepting answers once a poll closes.
-- Piloted in two classrooms with around 40 students.
+## Beyond the Code
 
-🛠️ Technologies I've worked with
-Python · Java · JavaScript · C++ · HTML/CSS · SQL · Django · Vue.js · Node.js · Git
+I interviewed UCLA Professor Carey Nachenberg and co-produced a [three-minute video about how Shazam recognizes a song](https://www.youtube.com/watch?v=Zs7_kfT6ZVo).
+
+Away from my laptop, I play tennis and electric guitar. I’m always looking for a good bakery or my next K-drama.
+
+[LinkedIn](https://www.linkedin.com/in/nicole-soltsov/) · [Email](mailto:nicoles342@g.ucla.edu)
